@@ -16,3 +16,4 @@ By Opek フリナ
 # recovery_device_infinix_X6853
 # recovery_device_infinix_X6853
 # recovery_device_infinix_X6853
+# recovery_device_infinix_X6853
