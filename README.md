@@ -13,7 +13,3 @@ By Opek フリナ
 
 - Works with vendor_boot
 - Dynamic partitions: True
-# recovery_device_infinix_X6853
-# recovery_device_infinix_X6853
-# recovery_device_infinix_X6853
-# recovery_device_infinix_X6853
